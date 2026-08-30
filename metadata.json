@@ -1,0 +1,6 @@
+{
+  "name": "Wish Jinny",
+  "description": "Wish Jinny - Premium AI-powered e-commerce application connected with Wishjinny.com featuring real product catalogs, AI shopping assistant, multi-vendor support, visual theme builder, cart, wishlist, checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
